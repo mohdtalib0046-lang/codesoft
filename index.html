@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mohd Talib | Portfolio</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(-45deg,#0f172a,#1e293b,#0ea5e9,#2563eb);
+background-size:400% 400%;
+animation:bg 12s ease infinite;
+color:white;
+}
+
+@keyframes bg{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:rgba(255,255,255,0.1);
+backdrop-filter:blur(15px);
+z-index:1000;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:20px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+font-weight:bold;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#38bdf8;
+}
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.glass{
+background:rgba(255,255,255,0.1);
+backdrop-filter:blur(15px);
+border:1px solid rgba(255,255,255,0.2);
+padding:50px;
+border-radius:25px;
+max-width:800px;
+box-shadow:0 8px 32px rgba(0,0,0,0.3);
+}
+
+.profile{
+width:180px;
+height:180px;
+border-radius:50%;
+object-fit:cover;
+border:5px solid white;
+margin-bottom:20px;
+}
+
+.hero h1{
+font-size:3rem;
+}
+
+.hero h2{
+margin:10px 0;
+color:#38bdf8;
+}
+
+.hero p{
+margin:20px 0;
+line-height:1.8;
+}
+
+.btn{
+display:inline-block;
+padding:12px 25px;
+background:#2563eb;
+color:white;
+text-decoration:none;
+border-radius:30px;
+margin:10px;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-5px);
+}
+
+section{
+padding:100px 10%;
+}
+
+.section-title{
+text-align:center;
+font-size:2.5rem;
+margin-bottom:40px;
+}
+
+.skills,.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:rgba(255,255,255,0.1);
+backdrop-filter:blur(15px);
+padding:25px;
+border-radius:20px;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h3{
+margin-bottom:10px;
+}
+
+.contact{
+text-align:center;
+}
+
+.contact p{
+margin:10px 0;
+font-size:18px;
+}
+
+.socials a{
+font-size:30px;
+margin:10px;
+color:white;
+transition:.3s;
+}
+
+.socials a:hover{
+color:#38bdf8;
+}
+
+footer{
+text-align:center;
+padding:30px;
+background:rgba(0,0,0,0.3);
+}
+
+@media(max-width:768px){
+
+nav{
+flex-direction:column;
+}
+
+nav ul{
+margin-top:15px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.hero h1{
+font-size:2rem;
+}
+
+.glass{
+padding:25px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="logo">Mohd Talib</div>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section class="hero" id="about">
+<div class="glass" data-aos="zoom-in">
+
+<img src="C:\Users\hp\Downloads\meri photo 2.jpeg" class="profile" alt="Mohd Talib">
+
+<h1>Mohd Talib</h1>
+
+<h2><span id="typing"></span></h2>
+
+<p>
+B.Tech CSE Student | Full Stack Developer |
+AI/ML Enthusiast | Open Source Learner
+</p>
+
+<a href="#projects" class="btn">View Projects</a>
+<a href="C:\Users\hp\Downloads\resume3.docx" class="btn" download>Download Resume</a>
+
+</div>
+</section>
+
+<section id="skills">
+
+<h2 class="section-title">Skills</h2>
+
+<div class="skills">
+
+<div class="card">HTML</div>
+<div class="card">CSS</div>
+<div class="card">JavaScript</div>
+<div class="card">React.js</div>
+<div class="card">Node.js</div>
+<div class="card">Express.js</div>
+<div class="card">MongoDB</div>
+<div class="card">Java</div>
+<div class="card">Python</div>
+<div class="card">Git & GitHub</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2 class="section-title">Projects</h2>
+
+<div class="projects">
+
+<div class="card">
+<h3>Weather App</h3>
+<p>Real-time weather application using OpenWeather API.</p>
+</div>
+
+<div class="card">
+<h3>Job Portal</h3>
+<p>MERN Stack based Job Portal for recruiters and candidates.</p>
+</div>
+
+<div class="card">
+<h3>AI Job Recommendation Engine</h3>
+<p>Resume analysis and AI-powered job recommendations.</p>
+</div>
+
+<div class="card">
+<h3>Portfolio Website</h3>
+<p>Responsive portfolio website with modern UI design.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="section-title">Contact Me</h2>
+
+<div class="contact">
+
+<p>📧 Email: mohdtalib0046@gmail.com</p>
+
+<p>📱 Phone: +91 7521841499</p>
+
+<div class="socials">
+
+<a href="https://www.linkedin.com/in/mohd-talib-862176327/" target="_blank">
+<i class="fab fa-linkedin"></i>
+</a>
+
+<a href="https://github.com/mohdtalib0046-lang" target="_blank">
+<i class="fab fa-github"></i>
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Mohd Talib | All Rights Reserved</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+<script>
+new Typed("#typing",{
+strings:[
+"Full Stack Developer",
+"AI/ML Enthusiast",
+"Web Developer",
+"Problem Solver"
+],
+typeSpeed:70,
+backSpeed:50,
+loop:true
+});
+</script>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+AOS.init({
+duration:1000
+});
+</script>
+
+</body>
+</html>
